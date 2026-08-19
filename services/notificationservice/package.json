@@ -11,8 +11,8 @@
   "author": "white duck",
   "license": "MIT",
   "dependencies": {
-    "dapr-client": "^2.1.0",
-    "express": "^4.17.3"
+    "dapr-client": "^3.6.1",
+    "express": "^4.22.0"
   },
   "devDependencies": {
     "@types/express": "^4.17.13",
